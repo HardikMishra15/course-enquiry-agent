@@ -52,6 +52,30 @@ That last one is how I verify the data layer without spending a model call: it r
 
 Question 6 is the interesting one: there is no C999, so the correct behaviour is to say so rather than invent a course.
 
+## Sample output
+
+`python check_tools.py` on a fresh clone, no API key needed:
+
+```
+Q1: What are the details of C105?
+tool: get_course_details({'course_id': 'C105'})
+Course ID: C105
+Course name: Django Web Development
+Category: Web Development
+Fee: Rs. 12,000
+Duration: 60 hours
+Level: Intermediate
+Seats available: 7
+...
+Q6: Show me details for C999.
+tool: get_course_details({'course_id': 'C999'})
+No matching record was found for course ID C999.
+```
+
+The full run for all six questions is in
+[`docs/sample-run.txt`](docs/sample-run.txt) and
+[`docs/test-run.png`](docs/test-run.png).
+
 ## How it works
 
 `course_data.py` loads the CSV into a list of dictionaries and exposes three plain functions: look up one course by ID, filter by category, and filter by fee and level with seats remaining. `agent.py` wraps each function in a LangChain `@tool`, so the model sees the name, the description and the arguments, then builds one agent with `create_agent` on Gemini (`gemini-3.8-flash`). Each question goes in as a message; the model chooses a tool, the tool reads the CSV, and the model turns the rows into a short plain-English answer.

@@ -1,0 +1,62 @@
+======================================================================
+Q1: What are the details of C105?
+tool: get_course_details({'course_id': 'C105'})
+----------------------------------------------------------------------
+Course ID: C105
+Course name: Django Web Development
+Category: Web Development
+Fee: Rs. 12,000
+Duration: 60 hours
+Level: Intermediate
+Seats available: 7
+
+======================================================================
+Q2: Show me all Analytics courses.
+tool: list_courses({'category': 'Analytics'})
+----------------------------------------------------------------------
+4 course(s) in Analytics:
+1. C104 - Power BI Analytics | Analytics | Rs. 9,000 | 40 hours | Beginner | seats available: 0
+2. C106 - Data Analysis with Pandas | Analytics | Rs. 7,500 | 35 hours | Beginner | seats available: 9
+3. C109 - Excel for Business | Analytics | Rs. 4,500 | 20 hours | Beginner | seats available: 15
+4. C116 - Data Visualization | Analytics | Rs. 6,500 | 30 hours | Beginner | seats available: 8
+
+======================================================================
+Q3: Suggest a beginner course costing Rs. 7,000 or less.
+tool: recommend_courses({'max_fee': 7000, 'level': 'Beginner'})
+----------------------------------------------------------------------
+9 Beginner course(s) at or below Rs. 7,000 with seats available:
+1. C110 - Git and GitHub | DevOps | Rs. 3,500 | 15 hours | Beginner | seats available: 11
+2. C117 - HTML and CSS | Web Development | Rs. 4,000 | 25 hours | Beginner | seats available: 14
+3. C120 - API Testing with Postman | Web Development | Rs. 4,000 | 15 hours | Beginner | seats available: 10
+4. C109 - Excel for Business | Analytics | Rs. 4,500 | 20 hours | Beginner | seats available: 15
+5. C103 - SQL Essentials | Database | Rs. 5,000 | 25 hours | Beginner | seats available: 8
+6. C118 - Linux Essentials | DevOps | Rs. 5,500 | 25 hours | Beginner | seats available: 7
+7. C101 - Python Fundamentals | Programming | Rs. 6,000 | 30 hours | Beginner | seats available: 12
+8. C113 - JavaScript Fundamentals | Programming | Rs. 6,500 | 35 hours | Beginner | seats available: 6
+9. C116 - Data Visualization | Analytics | Rs. 6,500 | 30 hours | Beginner | seats available: 8
+
+======================================================================
+Q4: Are seats available for Power BI Analytics?
+tool: list_courses({'category': 'Analytics'})
+----------------------------------------------------------------------
+4 course(s) in Analytics:
+1. C104 - Power BI Analytics | Analytics | Rs. 9,000 | 40 hours | Beginner | seats available: 0
+2. C106 - Data Analysis with Pandas | Analytics | Rs. 7,500 | 35 hours | Beginner | seats available: 9
+3. C109 - Excel for Business | Analytics | Rs. 4,500 | 20 hours | Beginner | seats available: 15
+4. C116 - Data Visualization | Analytics | Rs. 6,500 | 30 hours | Beginner | seats available: 8
+
+======================================================================
+Q5: Do you have any advanced AI course?
+tool: list_courses({'category': 'AI'})
+----------------------------------------------------------------------
+3 course(s) in AI:
+1. C108 - Machine Learning | AI | Rs. 15,000 | 60 hours | Intermediate | seats available: 6
+2. C112 - Generative AI Basics | AI | Rs. 8,500 | 30 hours | Beginner | seats available: 10
+3. C119 - Deep Learning | AI | Rs. 18,000 | 65 hours | Advanced | seats available: 2
+
+======================================================================
+Q6: Show me details for C999.
+tool: get_course_details({'course_id': 'C999'})
+----------------------------------------------------------------------
+No matching record was found for course ID C999.
+
