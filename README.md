@@ -33,11 +33,15 @@ python agent.py                    # ask questions in the terminal, `exit` to st
 python run_test_questions.py       # runs the six test questions, saves outputs/test_output.txt
 ```
 
-No key needed for the tool check:
+No key needed for the checks:
 
 ```bash
-python check_tools.py
+python -m unittest discover -s tests -v   # the catalogue functions, 12 tests
+python check_tools.py                     # the three tools against the six questions
 ```
+
+GitHub Actions runs both of those on every push and pull request, so the badge
+on the repo reflects a real run.
 
 That last one is how I verify the data layer without spending a model call: it runs each of the six test questions straight against the tools and prints what the tool returns.
 
