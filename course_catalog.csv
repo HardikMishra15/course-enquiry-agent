@@ -1,0 +1,21 @@
+course_id,course_name,category,fee_inr,duration_hours,level,seats_available
+C101,Python Fundamentals,Programming,6000,30,Beginner,12
+C102,Advanced Python,Programming,8500,45,Intermediate,5
+C103,SQL Essentials,Database,5000,25,Beginner,8
+C104,Power BI Analytics,Analytics,9000,40,Beginner,0
+C105,Django Web Development,Web Development,12000,60,Intermediate,7
+C106,Data Analysis with Pandas,Analytics,7500,35,Beginner,9
+C107,FastAPI Development,Web Development,10000,45,Intermediate,4
+C108,Machine Learning,AI,15000,60,Intermediate,6
+C109,Excel for Business,Analytics,4500,20,Beginner,15
+C110,Git and GitHub,DevOps,3500,15,Beginner,11
+C111,Docker Fundamentals,DevOps,7000,25,Intermediate,0
+C112,Generative AI Basics,AI,8500,30,Beginner,10
+C113,JavaScript Fundamentals,Programming,6500,35,Beginner,6
+C114,React Development,Web Development,11000,50,Intermediate,3
+C115,MySQL Advanced,Database,8000,35,Intermediate,5
+C116,Data Visualization,Analytics,6500,30,Beginner,8
+C117,HTML and CSS,Web Development,4000,25,Beginner,14
+C118,Linux Essentials,DevOps,5500,25,Beginner,7
+C119,Deep Learning,AI,18000,65,Advanced,2
+C120,API Testing with Postman,Web Development,4000,15,Beginner,10
